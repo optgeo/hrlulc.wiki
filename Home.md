@@ -40,3 +40,6 @@ Credit: High-Resolution Land Use and Land Cover (HRLULC) Map Products (JAXA)
 
 # 気付き
 - 10m データは分量が多いので、タスクを　5つほどに分割する方が良いかも知れない。ただし、1ファイルの処理に28時間ほどかかったりする場合もある。
+
+# See also
+- [高解像度土地利用土地被覆図ホームページ](https://www.eorc.jaxa.jp/ALOS/lulc/lulc_jindex.htm)
